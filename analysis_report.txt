@@ -1,0 +1,276 @@
+
+============================================================
+COGNIFYZ DATA ANALYSIS
+============================================================
+Dataset Shape: (9551, 21)
+
+First 5 Rows:
+   Restaurant ID         Restaurant Name  Country Code              City                                                                  Address                                    Locality                                              Locality Verbose   Longitude   Latitude                          Cuisines  Average Cost for two          Currency Has Table booking Has Online delivery Is delivering now Switch to order menu  Price range  Aggregate rating Rating color Rating text  Votes
+0        6317637        Le Petit Souffle           162       Makati City  Third Floor, Century City Mall, Kalayaan Avenue, Poblacion, Makati City   Century City Mall, Poblacion, Makati City        Century City Mall, Poblacion, Makati City, Makati City  121.027535  14.565443        French, Japanese, Desserts                  1100  Botswana Pula(P)               Yes                  No                No                   No            3               4.8   Dark Green   Excellent    314
+1        6304287        Izakaya Kikufuji           162       Makati City      Little Tokyo, 2277 Chino Roces Avenue, Legaspi Village, Makati City  Little Tokyo, Legaspi Village, Makati City       Little Tokyo, Legaspi Village, Makati City, Makati City  121.014101  14.553708                          Japanese                  1200  Botswana Pula(P)               Yes                  No                No                   No            3               4.5   Dark Green   Excellent    591
+2        6300002  Heat - Edsa Shangri-La           162  Mandaluyong City                 Edsa Shangri-La, 1 Garden Way, Ortigas, Mandaluyong City  Edsa Shangri-La, Ortigas, Mandaluyong City  Edsa Shangri-La, Ortigas, Mandaluyong City, Mandaluyong City  121.056831  14.581404  Seafood, Asian, Filipino, Indian                  4000  Botswana Pula(P)               Yes                  No                No                   No            4               4.4        Green   Very Good    270
+3        6318506                    Ooma           162  Mandaluyong City   Third Floor, Mega Fashion Hall, SM Megamall, Ortigas, Mandaluyong City      SM Megamall, Ortigas, Mandaluyong City      SM Megamall, Ortigas, Mandaluyong City, Mandaluyong City  121.056475  14.585318                   Japanese, Sushi                  1500  Botswana Pula(P)                No                  No                No                   No            4               4.9   Dark Green   Excellent    365
+4        6314302             Sambo Kojin           162  Mandaluyong City         Third Floor, Mega Atrium, SM Megamall, Ortigas, Mandaluyong City      SM Megamall, Ortigas, Mandaluyong City      SM Megamall, Ortigas, Mandaluyong City, Mandaluyong City  121.057508  14.584450                  Japanese, Korean                  1500  Botswana Pula(P)               Yes                  No                No                   No            4               4.8   Dark Green   Excellent    229
+
+Missing Values:
+Restaurant ID           0
+Restaurant Name         0
+Country Code            0
+City                    0
+Address                 0
+Locality                0
+Locality Verbose        0
+Longitude               0
+Latitude                0
+Cuisines                9
+Average Cost for two    0
+Currency                0
+Has Table booking       0
+Has Online delivery     0
+Is delivering now       0
+Switch to order menu    0
+Price range             0
+Aggregate rating        0
+Rating color            0
+Rating text             0
+Votes                   0
+
+============================================================
+LEVEL 1 - TASK 1: TOP CUISINES
+============================================================
+
+Top 3 Cuisines:
+North Indian    3960
+Chinese         2735
+Fast Food       1986
+
+Percentage:
+North Indian    41.461627
+Chinese         28.635745
+Fast Food       20.793634
+Saved plot: top_cuisines.png
+
+============================================================
+LEVEL 1 - TASK 2: CITY ANALYSIS
+============================================================
+
+Top 10 Cities:
+New Delhi       5473
+Gurgaon         1118
+Noida           1080
+Faridabad        251
+Ghaziabad         25
+Bhubaneshwar      21
+Amritsar          21
+Ahmedabad         21
+Lucknow           21
+Guwahati          21
+
+City with Most Restaurants:
+New Delhi (5473)
+
+Top 10 Cities by Average Rating:
+City
+Inner City          4.900000
+Quezon City         4.800000
+Makati City         4.650000
+Pasig City          4.633333
+Mandaluyong City    4.625000
+Beechworth          4.600000
+London              4.535000
+Taguig City         4.525000
+Tagaytay City       4.500000
+Secunderabad        4.500000
+
+Highest Average Rating City:
+Inner City (4.9)
+Saved plot: city_counts.png
+
+============================================================
+LEVEL 1 - TASK 3: PRICE RANGE DISTRIBUTION
+============================================================
+
+Price Range Counts:
+1    4444
+2    3113
+3    1408
+4     586
+
+Price Range Percentage:
+1    46.529159
+2    32.593446
+3    14.741912
+4     6.135483
+Saved plot: price_range_distribution.png
+
+============================================================
+LEVEL 1 - TASK 4: ONLINE DELIVERY
+============================================================
+
+Online Delivery Count:
+No     7100
+Yes    2451
+
+Online Delivery Percentage:
+No     74.337766
+Yes    25.662234
+
+Average Rating:
+Has Online delivery
+No     2.465296
+Yes    3.248837
+Saved plot: online_delivery_rating.png
+
+============================================================
+LEVEL 2 - TASK 1: RESTAURANT RATINGS
+============================================================
+
+Rating Distribution:
+0.0    2148
+1.8       1
+1.9       2
+2.0       7
+2.1      15
+2.2      27
+2.3      47
+2.4      87
+2.5     110
+2.6     191
+2.7     250
+2.8     315
+2.9     381
+3.0     468
+3.1     519
+3.2     522
+3.3     483
+3.4     498
+3.5     480
+3.6     458
+3.7     427
+3.8     400
+3.9     335
+4.0     266
+4.1     274
+4.2     221
+4.3     174
+4.4     144
+4.5      95
+4.6      78
+4.7      42
+4.8      25
+4.9      61
+
+Most Common Rating:
+0.0
+
+Average Number of Votes:
+156.91
+Saved plot: rating_distribution.png
+
+============================================================
+LEVEL 2 - TASK 2: CUISINE COMBINATION
+============================================================
+
+Top 10 Cuisine Combinations:
+North Indian                      936
+North Indian, Chinese             511
+Chinese                           354
+Fast Food                         354
+North Indian, Mughlai             334
+Cafe                              299
+Bakery                            218
+North Indian, Mughlai, Chinese    197
+Bakery, Desserts                  170
+Street Food                       149
+
+Highest Rated Popular Cuisine Combinations:
+                            count      mean
+Cuisines                                   
+Modern Indian                  11  4.345455
+Indian                         18  4.250000
+Seafood                        14  4.114286
+Thai                           16  4.100000
+Cafe, Continental, Italian     10  4.080000
+American, Burger               13  4.076923
+Japanese, Sushi                18  4.044444
+Pizza, Italian                 19  3.668421
+American                       31  3.667742
+Italian                        54  3.657407
+Saved plot: cuisine_combinations.png
+
+============================================================
+LEVEL 2 - TASK 3: GEOGRAPHIC ANALYSIS
+============================================================
+
+Latitude/Longitude Sample:
+    Latitude   Longitude
+0  14.565443  121.027535
+1  14.553708  121.014101
+2  14.581404  121.056831
+3  14.585318  121.056475
+4  14.584450  121.057508
+
+Densest Geographic Clusters (0.1-degree coordinate cells):
+Latitude cell  Longitude cell
+28.6           77.2              1602
+               77.3              1017
+28.5           77.1               733
+28.7           77.2               651
+28.6           77.1               628
+28.5           77.2               555
+28.7           77.1               467
+28.6           77.4               398
+28.7           77.3               339
+28.5           77.3               317
+Saved plot: geographic_distribution.png
+
+============================================================
+LEVEL 2 - TASK 4: RESTAURANT CHAINS
+============================================================
+
+Restaurant Chains:
+Cafe Coffee Day        83
+Domino's Pizza         79
+Subway                 63
+Green Chick Chop       51
+McDonald's             48
+Keventers              34
+Pizza Hut              30
+Giani                  29
+Baskin Robbins         28
+Barbeque Nation        26
+Giani's                22
+Barista                22
+Dunkin' Donuts         22
+Costa Coffee           20
+Pind Balluchi          20
+Wah Ji Wah             19
+Twenty Four Seven      19
+Pizza Hut Delivery     19
+Sagar Ratna            19
+Republic of Chicken    18
+
+Top 10 Restaurant Chains:
+Cafe Coffee Day     83
+Domino's Pizza      79
+Subway              63
+Green Chick Chop    51
+McDonald's          48
+Keventers           34
+Pizza Hut           30
+Giani               29
+Baskin Robbins      28
+Barbeque Nation     26
+
+Average Rating of Top Restaurant Chains:
+Barbeque Nation     4.353846
+McDonald's          3.339583
+Pizza Hut           3.320000
+Subway              2.907937
+Keventers           2.870588
+Domino's Pizza      2.740506
+Giani               2.689655
+Green Chick Chop    2.672549
+Cafe Coffee Day     2.419277
+Baskin Robbins      1.860714
+Saved plot: restaurant_chains.png
